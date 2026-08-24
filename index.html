@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Kios Pink - kebutuhan sembako lengkap, harga ekonomis, bersih dan terpercaya.">
+  <title>Kios Pink | Sembako Lengkap & Harga Ekonomis</title>
+  <style>
+    :root{
+      --pink:#ec1970;
+      --pink2:#ff5ca8;
+      --soft:#fff1f7;
+      --navy:#142b55;
+      --gold:#f7b719;
+      --green:#43a047;
+      --white:#fff;
+      --text:#25324a;
+      --shadow:0 14px 35px rgba(20,43,85,.12);
+    }
+    *{box-sizing:border-box;scroll-behavior:smooth}
+    body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--text);background:#fff}
+    a{text-decoration:none;color:inherit}
+    .topbar{background:var(--navy);color:#fff;text-align:center;padding:9px 16px;font-size:14px}
+    nav{position:sticky;top:0;z-index:20;background:#fff;box-shadow:0 3px 18px rgba(0,0,0,.08)}
+    .nav-inner{max-width:1120px;margin:auto;padding:14px 20px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+    .brand{display:flex;align-items:center;gap:10px;font-weight:900;font-size:22px;color:var(--pink)}
+    .mini-crown{font-size:27px}
+    .links{display:flex;gap:24px;font-weight:700;font-size:14px}
+    .links a:hover{color:var(--pink)}
+    .hero{background:linear-gradient(135deg,#fff4f9 0%,#fff 48%,#eef4ff 100%);padding:72px 20px 65px;overflow:hidden}
+    .hero-inner{max-width:1120px;margin:auto;display:grid;grid-template-columns:1.15fr .85fr;align-items:center;gap:45px}
+    .eyebrow{display:inline-block;background:#ffe0ee;color:var(--pink);font-weight:800;padding:8px 14px;border-radius:999px;margin-bottom:15px}
+    h1{font-size:clamp(42px,6vw,72px);line-height:.98;margin:0 0 20px;color:var(--navy)}
+    h1 span{color:var(--pink)}
+    .hero p{font-size:18px;line-height:1.7;max-width:650px}
+    .buttons{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+    .btn{padding:13px 21px;border-radius:12px;font-weight:800;display:inline-block}
+    .btn-primary{background:var(--pink);color:#fff;box-shadow:0 8px 20px rgba(236,25,112,.25)}
+    .btn-secondary{background:#fff;color:var(--navy);border:2px solid #dfe6f2}
+    .logo-card{background:#fff;border-radius:34px;padding:28px;text-align:center;box-shadow:var(--shadow);border:1px solid #ffe0ee}
+    .logo-circle{width:280px;height:280px;margin:auto;border-radius:50%;background:radial-gradient(circle at 50% 25%,#fff 0 25%,#ffe4f0 26% 60%,#ec1970 61% 100%);border:10px solid #fff;outline:5px solid var(--pink);display:flex;flex-direction:column;align-items:center;justify-content:center;box-shadow:0 16px 35px rgba(236,25,112,.2)}
+    .logo-circle .crown{font-size:82px;line-height:1}
+    .logo-circle strong{font-size:39px;color:var(--pink);letter-spacing:2px}
+    .logo-circle small{font-weight:900;color:var(--navy);letter-spacing:1px}
+    section{padding:72px 20px}
+    .container{max-width:1120px;margin:auto}
+    .section-title{text-align:center;margin-bottom:38px}
+    .section-title h2{font-size:36px;margin:0 0 10px;color:var(--navy)}
+    .section-title p{margin:0;color:#667085}
+    .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+    .card{background:#fff;border-radius:20px;padding:28px;box-shadow:var(--shadow);border:1px solid #edf0f6}
+    .icon{width:56px;height:56px;border-radius:16px;background:var(--soft);display:grid;place-items:center;font-size:28px;margin-bottom:17px}
+    .card h3{margin:0 0 9px;color:var(--navy)}
+    .card p{line-height:1.65;margin:0;color:#667085}
+    .products{background:#f8fafc}
+    .product-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+    .product{background:#fff;border-radius:18px;padding:20px;text-align:center;box-shadow:0 8px 22px rgba(20,43,85,.07)}
+    .product .emoji{font-size:48px;margin-bottom:10px}
+    .product h3{margin:8px 0;color:var(--navy)}
+    .product p{margin:0;color:#667085;font-size:14px}
+    .about{display:grid;grid-template-columns:.9fr 1.1fr;gap:45px;align-items:center}
+    .about-box{background:linear-gradient(145deg,var(--pink),#b80e56);color:#fff;border-radius:28px;padding:40px;box-shadow:var(--shadow);text-align:center}
+    .about-box .big{font-size:82px}
+    .about h2{font-size:36px;color:var(--navy);margin-top:0}
+    .about p{line-height:1.8;color:#667085}
+    .checks{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:20px}
+    .check{font-weight:700;background:#f8fafc;padding:13px;border-radius:12px}
+    .contact{background:linear-gradient(135deg,var(--navy),#203d73);color:#fff}
+    .contact-inner{display:grid;grid-template-columns:1fr 1fr;gap:35px;align-items:center}
+    .contact h2{font-size:40px;margin-top:0}
+    .contact p{line-height:1.7;color:#dce5f5}
+    .contact-card{background:#fff;color:var(--text);padding:28px;border-radius:22px}
+    .contact-item{padding:13px 0;border-bottom:1px solid #e8edf5}
+    .contact-item:last-child{border:0}
+    footer{background:#0d1c38;color:#cbd5e1;text-align:center;padding:24px 20px;font-size:14px}
+    .float{position:fixed;right:20px;bottom:20px;width:58px;height:58px;border-radius:50%;background:#25d366;color:#fff;display:grid;place-items:center;font-size:28px;box-shadow:0 10px 25px rgba(0,0,0,.2);z-index:30}
+    @media(max-width:850px){
+      .hero-inner,.about,.contact-inner{grid-template-columns:1fr}
+      .cards{grid-template-columns:1fr}
+      .product-grid{grid-template-columns:repeat(2,1fr)}
+      .links{display:none}
+      .hero{padding-top:50px}
+    }
+    @media(max-width:480px){
+      .product-grid{grid-template-columns:1fr 1fr}
+      .checks{grid-template-columns:1fr}
+      .logo-circle{width:235px;height:235px}
+      .logo-circle .crown{font-size:65px}
+      .logo-circle strong{font-size:32px}
+    }
+  </style>
+</head>
+<body>
+  <div class="topbar">💗 Kios Pink — Belanja Hemat, Kebutuhan Lengkap, Hati Tenang!</div>
+
+  <nav>
+    <div class="nav-inner">
+      <a class="brand" href="#beranda"><span class="mini-crown">👑</span> KIOS PINK</a>
+      <div class="links">
+        <a href="#beranda">Beranda</a>
+        <a href="#keunggulan">Keunggulan</a>
+        <a href="#produk">Produk</a>
+        <a href="#tentang">Tentang Kami</a>
+        <a href="#kontak">Kontak</a>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+    <section class="hero" id="beranda">
+      <div class="hero-inner">
+        <div>
+          <div class="eyebrow">✨ Sembako Lengkap & Ekonomis</div>
+          <h1>Selamat Datang di <span>Kios Pink</span> 👑</h1>
+          <p>
+            Kios Pink hadir untuk memenuhi kebutuhan sembako dan kebutuhan sehari-hari
+            dengan pelayanan yang ramah, tempat yang bersih, harga bersahabat, dan
+            kualitas yang dapat dipercaya.
+          </p>
+          <div class="buttons">
+            <a class="btn btn-primary" href="#produk">Lihat Produk</a>
+            <a class="btn btn-secondary" href="#kontak">Hubungi Kami</a>
+          </div>
+        </div>
+        <div class="logo-card">
+          <div class="logo-circle">
+            <div class="crown">👑</div>
+            <strong>PINK</strong>
+            <small>KIOS SEMBAKO</small>
+          </div>
+          <p><b>Terpercaya • Bersih • Ekonomis</b></p>
+        </div>
+      </div>
+    </section>
+
+    <section id="keunggulan">
+      <div class="container">
+        <div class="section-title">
+          <h2>Kenapa Belanja di Kios Pink?</h2>
+          <p>Kami berusaha memberikan pengalaman belanja yang nyaman untuk setiap pelanggan.</p>
+        </div>
+        <div class="cards">
+          <div class="card"><div class="icon">🛡️</div><h3>Terpercaya</h3><p>Mengutamakan pelayanan yang jujur, ramah, dan dapat dipercaya oleh pelanggan.</p></div>
+          <div class="card"><div class="icon">✨</div><h3>Bersih & Nyaman</h3><p>Menjaga kebersihan dan kerapian agar pelanggan merasa nyaman saat berbelanja.</p></div>
+          <div class="card"><div class="icon">💰</div><h3>Harga Ekonomis</h3><p>Menyediakan kebutuhan sehari-hari dengan harga yang bersahabat untuk keluarga.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="products" id="produk">
+      <div class="container">
+        <div class="section-title">
+          <h2>Produk yang Tersedia</h2>
+          <p>Berbagai kebutuhan rumah tangga untuk menemani aktivitas sehari-hari.</p>
+        </div>
+        <div class="product-grid">
+          <div class="product"><div class="emoji">🍚</div><h3>Beras</h3><p>Kebutuhan pokok keluarga</p></div>
+          <div class="product"><div class="emoji">🫗</div><h3>Minyak Goreng</h3><p>Untuk kebutuhan memasak</p></div>
+          <div class="product"><div class="emoji">🍬</div><h3>Gula & Tepung</h3><p>Berbagai kebutuhan dapur</p></div>
+          <div class="product"><div class="emoji">🍜</div><h3>Mie & Makanan</h3><p>Pilihan praktis sehari-hari</p></div>
+          <div class="product"><div class="emoji">🥛</div><h3>Susu & Minuman</h3><p>Beragam pilihan minuman</p></div>
+          <div class="product"><div class="emoji">🍪</div><h3>Snack</h3><p>Camilan untuk keluarga</p></div>
+          <div class="product"><div class="emoji">🧂</div><h3>Bumbu Dapur</h3><p>Pelengkap masakan</p></div>
+          <div class="product"><div class="emoji">🧴</div><h3>Kebutuhan Rumah</h3><p>Keperluan sehari-hari lainnya</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="tentang">
+      <div class="container about">
+        <div class="about-box">
+          <div class="big">👑</div>
+          <h2>KIOS PINK</h2>
+          <p style="color:#fff">Belanja Hemat • Kebutuhan Lengkap • Pelayanan Ramah</p>
+        </div>
+        <div>
+          <h2>Solusi Belanja Kebutuhan Keluarga</h2>
+          <p>
+            Kios Pink adalah usaha yang menyediakan berbagai barang sembako dan kebutuhan
+            sehari-hari masyarakat. Kami ingin menjadi pilihan belanja yang dekat,
+            praktis, ekonomis, dan nyaman bagi keluarga.
+          </p>
+          <p>
+            Dengan mengutamakan kebersihan, pelayanan yang baik, serta harga yang
+            bersahabat, Kios Pink siap membantu memenuhi kebutuhan rumah tangga Anda.
+          </p>
+          <div class="checks">
+            <div class="check">✓ Pelayanan Ramah</div>
+            <div class="check">✓ Harga Bersahabat</div>
+            <div class="check">✓ Tempat Bersih</div>
+            <div class="check">✓ Kebutuhan Beragam</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact" id="kontak">
+      <div class="container contact-inner">
+        <div>
+          <h2>Yuk, Belanja di Kios Pink! 💗</h2>
+          <p>
+            Jadikan Kios Pink sebagai pilihan untuk memenuhi kebutuhan sembako dan
+            kebutuhan sehari-hari Anda. Kami siap melayani dengan ramah dan sepenuh hati.
+          </p>
+        </div>
+        <div class="contact-card">
+          <h3>Informasi Kios</h3>
+          <div class="contact-item">📍 <b>Lokasi:</b> Silakan isi alamat kios</div>
+          <div class="contact-item">📞 <b>Telepon/WhatsApp:</b> Silakan isi nomor</div>
+          <div class="contact-item">🕒 <b>Jam Buka:</b> Silakan isi jam operasional</div>
+          <div class="contact-item">💗 <b>Slogan:</b> Belanja Hemat, Keluarga Sehat</div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <a class="float" href="#kontak" aria-label="Hubungi Kios Pink">💬</a>
+
+  <footer>
+    © 2026 Kios Pink. Sembako Lengkap • Harga Ekonomis • Pelayanan Terpercaya
+  </footer>
+</body>
+</html>
